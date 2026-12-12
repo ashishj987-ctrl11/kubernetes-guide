@@ -1,4 +1,4 @@
-# Day 34: Pods, ReplicaSets & Deployments (Minikube on AWS EC2)
+# Pods, ReplicaSets & Deployments (Minikube on AWS EC2)
 
 ## Lab Environment
 - **Cloud Host:** AWS EC2 (Ubuntu Linux) with 20 GB EBS volume & 2 GB swap

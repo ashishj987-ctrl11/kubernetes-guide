@@ -1,4 +1,4 @@
-# Day 34: Pods, ReplicaSets & Deployments — Architecture & Interview Q&A
+# Pods, ReplicaSets & Deployments — Architecture & Interview Q&A
 
 ## 1. High-Level Lab Architecture (AWS EC2 + Docker + Minikube)
 
